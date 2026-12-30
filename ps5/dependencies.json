@@ -23,83 +23,83 @@
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libblake3.a",
-      "bytes": 267188,
-      "sha256": "ccfeeb9baa5003699744559bfc6395fb11df46255b02c30024bb3672da8cda53"
+      "bytes": 278820,
+      "sha256": "d6ac0d8674e1583bac2371b837f5d5d3682e1d981aa7b4fe8fa06806233b82db"
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libcompiler.a",
-      "bytes": 536236,
-      "sha256": "e800b7ca6da24c5acaa934502c1c6a4511bf02de09025bf96c7747ea5745eab4"
+      "bytes": 531612,
+      "sha256": "59c3a61326d296bdd747e166970c56031138ed45b1c0dea60d29609f623a7217"
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libgallium.a",
-      "bytes": 21140646,
-      "sha256": "e7c27d147d3e3149d17c5b7929ec086c27daa0fade0b7b8706eeffbead8386e0"
+      "bytes": 21095254,
+      "sha256": "58c68b3a232468839075ee0993e26060f748dda36126f74cd6b449a45f0d17ce"
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libglapi.a",
-      "bytes": 2799896,
-      "sha256": "ddd18ea57811da8366fc061116586394904a8cf55e385b92c65b9d515aad9e9b"
+      "bytes": 2801192,
+      "sha256": "c0e94c2d0432a8d5bf35553c94d8b1cf25adef516e770af65b2519cfc967649e"
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libglapi_bridge.a",
-      "bytes": 1101914,
-      "sha256": "6b6c0ab8ac59a93c3c76eeabcd8c98fcee02520886a98ca188c60a9e5a9d0f5a"
+      "bytes": 1103058,
+      "sha256": "c6d2e1cc2d3520941d49b36a34467c5942793a3826926fc0ccc599709a587698"
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libglcpp.a",
-      "bytes": 636830,
-      "sha256": "f132109baa907e7e832ded2a57271248ed0210af1210b4404cec958b4e96b265"
+      "bytes": 641422,
+      "sha256": "774dabb0a8f0fc17966d71947b32addb1bdaa252f6ab2a853c33d55315e8dd63"
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libglsl.a",
-      "bytes": 14641508,
-      "sha256": "963b3cfabbea2fae03c25b01af37516b1a251d6546f0b86db1c1b74a8fab937b"
+      "bytes": 14651516,
+      "sha256": "e65b06a16c8a4b0d0841feaf68ec2b10daf5f5a7ab57064a3304cdeb53469da3"
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libglsl_util.a",
-      "bytes": 116054,
-      "sha256": "f71844e6c64c2cf68a4fece66cea1a57b3c836660d4d5895e52d0140f6ed5f7a"
+      "bytes": 115990,
+      "sha256": "2a20e18b11a6ea197b19b27792d636ee48c0f938c5c8649a3bbc0bc115391dcb"
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libmesa.a",
-      "bytes": 78415788,
-      "sha256": "ffd6888af17ac57e47d591599454c39155fff6ce2f52ac5bce66deac9d9662e7"
+      "bytes": 78487700,
+      "sha256": "4aacbb74902023ba8bd1e572f6998822a70b20e99553aa99df9e5f8174686042"
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libmesa_sse41.a",
-      "bytes": 6548,
-      "sha256": "2a739153a9195ef1175459290bcdb7e8db91b9ca6250d3e987c0fa014960c83e"
+      "bytes": 6340,
+      "sha256": "ca65cf048093e3b64c58cf02497e687a3dfa729721579e5a24da17e7b5a1f9e5"
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libmesa_util.a",
-      "bytes": 8789048,
-      "sha256": "5e28cd37a0d2b0b1a2dba063a30b9003db95f8a26470a318e29f43a475fded4f"
+      "bytes": 8797472,
+      "sha256": "88eec699993da355b72d97c189bc77a0441712d49c4d7f1e7dfb3829c43a23bc"
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libmesa_util_c11.a",
-      "bytes": 35732,
-      "sha256": "01cc1dfb4fe9550eeb8dd619e37624002acd8f2c8f2dcbf2d8cb4722242fb361"
+      "bytes": 35548,
+      "sha256": "e125f4ea03299dd5bb390231a6de80924e96e352dace0c2262f8ac8c1d5b22ee"
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libmesa_util_simd.a",
-      "bytes": 10212,
-      "sha256": "638d7a5f122fbd8e240bc50ff11ca4085c910378d0a0f78317ae1e5f2f19fc99"
+      "bytes": 10196,
+      "sha256": "5c75f1cc21099f6eda71240893e93fd6706aab46466bf961e35c0afd72129f32"
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libnir.a",
-      "bytes": 64178412,
-      "sha256": "0e75fc51f6fea822f3d8d2e5e9ab07a17216958ca66e122947e4009c3085a469"
+      "bytes": 64160932,
+      "sha256": "e6a3f6ff5e1ac3aba39b5a569e2bb1e001968272a7223f35ab97a41c1deb46b6"
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libpsbc.ps5.a",
-      "bytes": 130934436,
-      "sha256": "4d6e69b08379eac3190f855bce0b2b15e7532c47763f031ca18b238a77d246f1"
+      "bytes": 130769454,
+      "sha256": "141855b00300c2f91957a03f1c4c0cae9e2981128e0a71f606198f9ec9a01293"
     },
     {
       "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libvtn.a",
-      "bytes": 6788632,
-      "sha256": "8cf812f426afc2d20ffe1297f30fe0eb0ed8ad6c6720706b4d5974575c31be2e"
+      "bytes": 6779784,
+      "sha256": "1e389b0be46c6fcabcca3464c325e8e09fb760f8b915241ab3d0bd7e833fa256"
     },
     {
       "sdk_relative_path": "native-app-boilerplate/runtime/libc.prx",
@@ -116,8 +116,8 @@
       "prepared_native_inputs": [
         {
           "sdk_relative_path": "ac-gl-1080p60/sdk/lib/libps5_opengl_core33.a",
-          "bytes": 1993332,
-          "sha256": "ab73e05837999c3b7dd2cd422772949f18f66dbc343cc1544cd96411ed995015"
+          "bytes": 1996564,
+          "sha256": "1916a6be62749abd1ce6a5368dcbd29164d45258095365eafd768ca125fe2a31"
         },
         {
           "sdk_relative_path": "ps5-opengl-030/ps5-opengl/build/sdl2-native/sdk/lib/libSDL2.a",
@@ -134,8 +134,8 @@
       "prepared_native_inputs": [
         {
           "sdk_relative_path": "ac-gl-2160p60/sdk/lib/libps5_opengl_core33.a",
-          "bytes": 1993332,
-          "sha256": "999434fcd22aac84a5776fa09877b3f953a199a94682f7d310220cda5192c916"
+          "bytes": 1996564,
+          "sha256": "24bcbeddc35535d793418029c663bae90b8cf81c5dac0db3092916c7e06e2d72"
         },
         {
           "sdk_relative_path": "ps5-opengl-030/ps5-opengl/build/soh-sdl-2160p120/sdk/lib/libSDL2.a",

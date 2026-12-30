@@ -150,7 +150,7 @@ static void Nap_AudioSysProcess(AudioPort* port) {
         case AUDIOCMD_SET_EFFECT_BANK:
         case AUDIOCMD_SET_VOICE_BANK:
             OverwriteBank(port->command.opcode - AUDIOCMD_SET_PERC_BANK, port->command.arg1, port->command.arg2,
-                          port->param.asS32);
+                          (uintptr_t)port->param.asVoidPtr);
             break;
         case AUDIOCMD_FORCE_STOP_ALL_GROUPS:
             s32 flags = port->param.asS32;
@@ -181,7 +181,9 @@ static void Nap_AudioSysProcess(AudioPort* port) {
 #endif
             break;
         case AUDIOCMD_SET_DELAY_LINE_PARAM:
-            Nas_SetDelayLineParam(port->command.arg1, port->command.arg0, port->param.asS32, FALSE);
+            /* type 0 passes an fxconfig pointer, the others a signed value */
+            Nas_SetDelayLineParam(port->command.arg1, port->command.arg0,
+                                  port->command.arg0 == 0 ? (intptr_t)port->param.asVoidPtr : port->param.asS32, FALSE);
             break;
         default:
             break;

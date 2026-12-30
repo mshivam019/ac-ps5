@@ -8,7 +8,7 @@ different layout and must not be used for the catalog record.
 After the final release is built, run:
 
 ```sh
-python3 ps5/tools/prepare-catalog.py --version v1.0.0
+python3 ps5/tools/prepare-catalog.py --version v1.0.1
 python3 -m catalog check --apps-dir /path/to/ac-ps5/dist/catalog/apps
 ```
 

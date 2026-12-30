@@ -211,9 +211,9 @@ struct actor_structure_s {
 
     /* general purpose members with unique usage between structure actors */
     /* 0x2B8 */ int arg0;
-    /* 0x2BC */ int arg1;
+    /* 0x2BC */ intptr_t arg1; /* carries an Animal_c* in the house actor */
     /* 0x2C0 */ int arg2;
-    /* 0x2C4 */ int arg3;
+    /* 0x2C4 */ intptr_t arg3; /* carries an ACTOR* in the train actor */
 
     /* general purpose float members with unique usage between structure actors*/
     /* 0x2C8 */ f32 arg0_f;

@@ -32,7 +32,7 @@ not every loader can run titles directly from every USB format or path.
 
 ## Already installed from ProsperoStore?
 
-**Easier optional setup:** download [PS5-Install-Helper-v1.2.0.zip](https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/PS5-Install-Helper-v1.2.0.zip), then:
+**Easier optional setup:** download [PS5-Install-Helper-v1.2.0.zip](https://github.com/mshivam019/ac-ps5/releases/download/v1.0.1/PS5-Install-Helper-v1.2.0.zip), then:
 
 1. Open **Store-Setup-Windows.cmd** on Windows, or run `sh store-setup.sh` on Linux/macOS.
 2. Choose the game file/prepared folder described above, then an output location on your computer or USB drive.
@@ -77,7 +77,7 @@ prepared USB folder does not install itself just by plugging the drive in.
 
 ## Optional common file helper
 
-[Download PS5-Install-Helper-v1.2.0.zip](https://github.com/mshivam019/ac-ps5/releases/download/v1.0.0/PS5-Install-Helper-v1.2.0.zip).
+[Download PS5-Install-Helper-v1.2.0.zip](https://github.com/mshivam019/ac-ps5/releases/download/v1.0.1/PS5-Install-Helper-v1.2.0.zip).
 It runs on a computer with **Python 3.9+**, uses only the standard library, and
 needs no PS5 SDK, PS5 Upload or extra Python packages. The game-specific converter
 requirements above still apply. Manual copying does not require this helper.
@@ -166,12 +166,12 @@ another compatible FTP server. Game-data-only transfer avoids uploading the app.
 
 ## Updates and recovering game files
 
-**October 20 color fix:** the existing v1.0.0 downloads have been refreshed to
-correct the blue/cyan tint. Download the app ZIP again if you have an earlier
-copy. Close Animal Crossing, then merge the new `PPSA99660` app files into the
-installed folder. Keep your existing `data` folder and saves. There is no need
-to prepare the ISO or HD textures again. Store users need the refreshed app
-package; running the game-data helper alone does not update the executable.
+**v1.0.1** fixes the black screen after about a minute on the title screen. It
+also contains the October 20 color fix. Close Animal Crossing, then merge the new
+`PPSA99660` app files into the installed folder. Keep your existing `data` folder
+and saves. There is no need to prepare the ISO or HD textures again. Store users
+need the new app package; running the game-data helper alone does not update the
+executable.
 
 Keep saves, configuration, mods and separately prepared game data. When copying
 an app update manually, merge app files; do not delete the entire installed folder.

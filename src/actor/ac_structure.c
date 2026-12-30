@@ -4,6 +4,13 @@
 #include "m_name_table.h"
 #include "m_malloc.h"
 #include "m_common_data.h"
+#ifdef TARGET_PC
+#include "ac_boat.h"
+#include "ac_dump.h"
+#include "ac_radio.h"
+#include "ac_shrine.h"
+#include "ac_toudai.h"
+#endif
 
 static void aSTR_actor_ct(ACTOR* actor, GAME* game);
 static void aSTR_actor_dt(ACTOR* actor, GAME* game);
@@ -24,14 +31,17 @@ ACTOR_PROFILE Structure_Profile = { mAc_PROFILE_STRUCTURE,
 
 static u8 aSTR_overlay[aSTR_ACTOR_TBL_COUNT][aSTR_OVERLAY_SIZE];
 #ifdef TARGET_PC
-/* Structure profiles such as TOUDAI_ACTOR are larger than STRUCTURE_ACTOR because of Delta time. 
- * If you are modding, be careful to not make the same mistake. */
-#define aSTR_PC_ACTOR_SLOT_SIZE 0x300
-
+/* Every structure actor is placed in one of these slots, and some have their own struct. The union is as
+ * large as the largest of them. A slot that is too small lets one actor write over the header of the
+ * next one, and Actor_info_dt then never finishes deleting the list. Add new structs here. */
 typedef union {
     u64 align;
     STRUCTURE_ACTOR actor;
-    u8 bytes[aSTR_PC_ACTOR_SLOT_SIZE];
+    SHRINE_ACTOR shrine;
+    TOUDAI_ACTOR toudai;
+    BOAT_ACTOR boat;
+    RADIO_ACTOR radio;
+    DUMP_ACTOR dump;
 } aSTR_pc_actor_storage_c;
 
 static aSTR_pc_actor_storage_c aSTR_actor_cl[aSTR_ACTOR_TBL_COUNT];

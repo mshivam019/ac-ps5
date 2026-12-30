@@ -3,9 +3,10 @@ Use that guide for internal/USB storage, offline copying or Wi-Fi FTP.
 M.2, Ethernet and PS5 Upload are optional. Paths in older instructions below
 describe the developer setup, not required hardware or transfer software.
 
-Animal Crossing native PS5 — v1.0.0
+Animal Crossing native PS5 — v1.0.1
 
-Native startup, town gameplay and saving have been tested on firmware 9.00.
+Native startup, town gameplay and saving were tested on firmware 9.00 with
+v1.0.0. The v1.0.1 fixes were tested in a Linux build, not yet on a console.
 4K targets 60 Hz but measured performance varies around 30–60 FPS by scene.
 Use the existing firmware 9.00 kstuff + ShadowMount setup.
 

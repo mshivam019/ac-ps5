@@ -4,7 +4,7 @@ From the prepared SDK workspace, build with `tools/build.sh --profile 2160p60`.
 After testing that exact title folder on console, commit the source, then run:
 
 ```sh
-tools/release.sh --version v1.0.0 --console-tested
+tools/release.sh --version v1.0.1 --console-tested
 ```
 
 This packages the existing `dist/PPSA99660` into profile-named Windows/Linux

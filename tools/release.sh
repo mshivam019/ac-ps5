@@ -7,7 +7,7 @@ while (($#)); do
   case "$1" in
     --version) version=${2:?Missing version}; shift 2 ;;
     --console-tested) tested=(--console-tested); shift ;;
-    *) echo "Usage: tools/release.sh --version v1.0.0 [--console-tested]" >&2; exit 2 ;;
+    *) echo "Usage: tools/release.sh --version v1.0.1 [--console-tested]" >&2; exit 2 ;;
   esac
 done
 [[ "$version" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[a-z0-9.]+)?$ ]] || { echo "Invalid or missing version" >&2; exit 2; }

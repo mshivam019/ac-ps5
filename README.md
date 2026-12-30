@@ -10,10 +10,10 @@ Native PS5 port of the USA GameCube release, based on ACreTeam's decompilation,
 FlyingMeta's PC platform layer and PalindromicBreadLoaf's 64-bit adaptations.
 The game is compiled for PS5; no GameCube emulator runs underneath it.
 
-[Download v1.0.0](https://github.com/mshivam019/ac-ps5/releases/tag/v1.0.0) · [Installation and controls](ps5/INSTALL.txt) · [Build from source](docs/BUILDING.md)
+[Download v1.0.1](https://github.com/mshivam019/ac-ps5/releases/tag/v1.0.1) · [Installation and controls](ps5/INSTALL.txt) · [Build from source](docs/BUILDING.md)
 
-The v1.0.0 downloads were refreshed on October 20 to fix the blue/cyan tint.
-If you downloaded an earlier copy, install the refreshed app files using the
+v1.0.1 fixes the black screen that appeared after about a minute on the title
+screen. To update, install the new app files using the
 [update instructions](INSTALL.md#updates-and-recovering-game-files).
 
 ## Features

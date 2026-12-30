@@ -183,6 +183,12 @@ void aWeatherRain_draw(aWeather_Priv* priv, GAME* game) {
         graph = play->game.graph;
 
         disp = disp >> 1;
+#ifdef TARGET_PC
+        /* The timer is a float here. Just above zero it still rounds to frame 8, one past the last picture. */
+        if (disp >= ARRAY_COUNT(aWeather_rain_picha_disp)) {
+            disp = ARRAY_COUNT(aWeather_rain_picha_disp) - 1;
+        }
+#endif
 
         Matrix_translate(pos.x, pos.y, pos.z, MTX_LOAD);
         Matrix_mult(&play->billboard_matrix, MTX_MULT);

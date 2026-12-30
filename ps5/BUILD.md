@@ -52,8 +52,8 @@ stability.
 Release scripts follow the other ports:
 
 ```sh
-python3 ps5/tools/package-release.py --version v1.0.0
-python3 ps5/tools/package-source.py --output dist/releases/v1.0.0/animal-crossing-ps5-v1.0.0-source.tar.gz
+python3 ps5/tools/package-release.py --version v1.0.1
+python3 ps5/tools/package-source.py --output dist/releases/v1.0.1/animal-crossing-ps5-v1.0.1-source.tar.gz
 ```
 
 The catalog ZIP has `PPSA99660/` at its root. Both installer ZIPs contain the same native PS5 executable, a platform-specific

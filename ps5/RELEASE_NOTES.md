@@ -1,24 +1,35 @@
-# Animal Crossing for PS5 — v1.0.0
+# Animal Crossing for PS5 — v1.0.1
 
-## Changes
+This release fixes the black screen that appeared if you left the title screen
+alone for about a minute. The game now returns to the Nintendo logo and starts
+the next title scene.
 
-- Native PS5 build with 4K / 60 FPS target and an optional 1080p profile.
-- Corrected blank-screen rendering and startup portability issues.
-- Fixed oversized NPC slots so station characters can spawn correctly.
-- Fixed save-storage exhaustion by limiting the graphics diagnostic log.
-- Added DualSense replacements for identified GameCube prompt textures, including the separate notice-board button faces.
-- Removed the large Backspace, OK, Cursor and Space labels beside the keyboard icons; input functions and keyboard-mode indicators are retained.
-- Added sourced leaf icon and matching selection/launch backgrounds.
-- Added a catalog-format title ZIP alongside Windows/Linux installer packages.
+The fixes were tested in a Linux build of the same game code. They have not been
+tested on a PS5 yet.
+
+## Fixes
+
+- Fixed the permanent black screen after the title screen fades out.
+- Fixed a possible crash while it rains.
+- Fixed several places where a 64-bit address was cut to 32 bits: the train,
+  villager houses, insects, the town tune editor and sound messages.
+- Includes the October 20 color fix from v1.0.0.
+
+## Updating
+
+Save and close Animal Crossing. Merge the new `PPSA99660` files into your
+installed `PPSA99660` folder and keep your `data` folder and saves. You do not
+need to prepare the ISO or HD textures again.
+
+## Downloads
+
+- `PPSA99660.zip` contains the app folder for manual or store installation.
+- The Windows and Linux ZIPs contain the same PS5 app with installer tools.
+- `PS5-Install-Helper-v1.2.0.zip` is an optional helper that prepares your game
+  files. It has not changed.
 
 ## Requirements
 
-- A compatible jailbroken PS5 and native-title installation workflow.
-- Your own Animal Crossing USA GAFE01 revision 0 ISO/GCM, prepared separately.
-- Optional HD texture pack, installed separately. No game data or community pack is included.
-
-## Installation
-
-- PPSA99660.zip contains the native title folder at the ZIP root for catalog/store installation.
-- Windows/Linux ZIPs contain the same PS5 application and platform-specific installer helpers.
-- Back up saves, save normally and close the title before updating. Existing saves and private game data are preserved by the installer.
+- A PS5 that can run homebrew titles.
+- Your own Animal Crossing USA GAFE01 revision 0 ISO/GCM. No game data, HD
+  texture pack or saves are included.
